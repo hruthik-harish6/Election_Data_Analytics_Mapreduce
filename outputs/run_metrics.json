@@ -1,0 +1,10 @@
+{
+  "input_records": 28,
+  "mapper_tasks": 4,
+  "logical_workers": 4,
+  "mapper_emissions": 84,
+  "shuffle_keys": 35,
+  "processing_time_ms": 3.535,
+  "throughput_records_per_second": 7920.76,
+  "processing_mode": "local threaded MapReduce demonstration"
+}

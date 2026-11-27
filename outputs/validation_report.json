@@ -1,0 +1,12 @@
+{
+  "rows": 28,
+  "unique_constituencies": 28,
+  "missing_required_values": 0,
+  "duplicate_constituencies": 0,
+  "party_seat_counts": {
+    "BJP": 17,
+    "INC": 9,
+    "JD(S)": 2
+  },
+  "checks_passed": true
+}
